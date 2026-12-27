@@ -1,0 +1,28 @@
+h1 {
+    color: rgb(148, 225, 148);
+}
+
+h2 {
+    color: grey;
+}
+
+p {
+    color: rgb(245, 246, 245);
+}
+
+body {
+    background-color:rgb(6, 41, 6);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 0.5rem;
+}
+
+#mammoth {
+    width: 22rem; 
+    height: 12rem;
+    border-radius: 4rem;
+}
+
+.animal-info {
+    display: flex;
+    gap: 1rem;
+}
